@@ -44,8 +44,37 @@ endmodule
 module top_module( input a, input b, output out );
     assign out = a ^ b;
 endmodule
+//7458
+module top_module ( 
+    input p1a, p1b, p1c, p1d, p1e, p1f,
+    output p1y,
+    input p2a, p2b, p2c, p2d,
+    output p2y );
+wire p,q,r,s;
+    assign p=p2a&p2b;
+    assign q=p2c&p2d;
+    assign p2y=p|q;
+    assign r=p1a&p1b&p1c;
+    assign s=p1e&p1d&p1f;
+    assign p1y=r|s;
+endmodule
 
 // Xnor gate
 module top_module( input a, input b, output out );
     assign out = ~(a ^ b);
+endmodule
+
+//declaring wires
+module top_module(
+    input a,
+    input b,
+    input c,
+    input d,
+    output out,
+    output out_n   ); 
+    wire p,q;
+    assign p=a&b;
+    assign q=c&d;
+    assign out=p|q;
+    assign out_n=~out;
 endmodule
