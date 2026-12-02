@@ -16,9 +16,11 @@ Samiya, ECE student at JNTUA (3rd year). Interested in VLSI and digital design.
 | test.v | AND gate with a basic testbench |
 
 ## How to run
+```
 iverilog -o out test.v
 vvp out
 gtkwave wave.vcd
+```
 
 ## Roadmap
 - [ ] Combinational circuits (mux, decoder, adder)
