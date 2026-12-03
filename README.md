@@ -15,6 +15,7 @@ Samiya, ECE student at JNTUA (3rd year). Interested in VLSI and digital design.
 |------|-------------|
 | test.v | AND gate with a basic testbench |
 | gates.v | HDLBits basic gate solutions |
+| vectors.v | vector related solutions |
 
 ## How to run
 ```
